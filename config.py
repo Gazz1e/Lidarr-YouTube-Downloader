@@ -173,6 +173,7 @@ def load_config():
         ),
         "audio_format": os.getenv("AUDIO_FORMAT", "mp3"),
         "audio_quality": os.getenv("AUDIO_QUALITY", "320"),
+        "ytdlp_format": os.getenv("YTDLP_FORMAT", "bestaudio/best"),        
         "lidarr_rename_after_import": (
             os.getenv("LIDARR_RENAME_AFTER_IMPORT", "false").lower() == "true"
         ),

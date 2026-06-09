@@ -1756,7 +1756,7 @@ def _build_ydl_opts(config, temp_file):
     opts = {
         "quiet": True,
         "no_warnings": True,
-        "format": "bestaudio/best",
+        "format": config.get("ytdlp_format", "bestaudio/best"),
         "postprocessors": [pp],
         "outtmpl": temp_file,
         "noplaylist": True,
